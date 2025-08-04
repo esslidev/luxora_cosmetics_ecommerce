@@ -15,7 +15,7 @@ class PoliciesLocation extends BeamLocation<BeamState> {
       BeamPage(
         key: ValueKey(AppPaths.routes.policiesScreen),
         title:
-            '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.policiesScreen)}',
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.policiesScreen)}',
         child: const PoliciesScreen(),
       ),
     ];

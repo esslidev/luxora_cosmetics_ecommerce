@@ -15,10 +15,11 @@ class ResetPasswordLocation extends BeamLocation<BeamState> {
     final String? token = uri.queryParameters['token'];
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.resetPasswordScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.resetPasswordScreen)}',
-          child: ResetPasswordScreen()),
+        key: ValueKey(AppPaths.routes.resetPasswordScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.resetPasswordScreen)}',
+        child: ResetPasswordScreen(),
+      ),
     ];
     return pages;
   }

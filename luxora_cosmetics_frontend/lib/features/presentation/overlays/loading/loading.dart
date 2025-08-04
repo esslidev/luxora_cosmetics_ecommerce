@@ -90,7 +90,7 @@ class LoadingOverlay {
         ),*/
         SizedBox(height: r.size(4)),
         CustomText(
-          text: appName.toUpperCase(),
+          text: AppConfig.appName.toUpperCase(),
           fontSize: r.size(10),
           fontWeight: FontWeight.bold,
           color: AppColors.light.accent,

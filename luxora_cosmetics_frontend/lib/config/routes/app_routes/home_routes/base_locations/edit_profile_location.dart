@@ -13,10 +13,11 @@ class EditProfileLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.editProfileScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.editProfileScreen)}',
-          child: const EditProfileScreen()),
+        key: ValueKey(AppPaths.routes.editProfileScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.editProfileScreen)}',
+        child: const EditProfileScreen(),
+      ),
     ];
     return pages;
   }

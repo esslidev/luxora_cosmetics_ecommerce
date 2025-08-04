@@ -34,13 +34,13 @@ class _RediscoverBannerState extends State<RediscoverBanner> {
     return CustomField(
       children: [
         CustomText(
-          text: 'Rediscover',
+          text: 'Redécouvrez',
           fontFamily: 'recoleta',
           fontSize: fontSize ?? r.size(42),
           lineHeight: 1,
         ),
         CustomText(
-          text: 'Your Natural',
+          text: 'votre beauté',
           fontFamily: 'recoleta',
           fontSize: fontSize ?? r.size(42),
           lineHeight: 1,
@@ -57,7 +57,7 @@ class _RediscoverBannerState extends State<RediscoverBanner> {
               ),
             ),
             CustomText(
-              text: 'Beauty',
+              text: 'naturelle',
               fontFamily: 'recoleta',
               fontSize: fontSize ?? r.size(42),
               lineHeight: 1,

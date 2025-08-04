@@ -118,7 +118,7 @@ class _PoliciesScreenState extends State<PoliciesScreen> {
             "Ces données sont utilisées exclusivement pour le traitement de vos commandes et la communication avec vous.",
             "Nous ne partageons pas vos informations avec des tiers sans votre consentement explicite.",
             "Vous avez le droit d'accéder, de modifier ou de supprimer vos données personnelles à tout moment.",
-            "Pour exercer vos droits, contactez-nous à : ${addressEmail}.",
+            "Pour exercer vos droits, contactez-nous à : ${AppConfig.addressEmail}.",
           ],
         ),
 

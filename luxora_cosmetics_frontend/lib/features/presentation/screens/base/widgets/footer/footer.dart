@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:luxora_cosmetics_frontend/core/constants/app_colors.dart';
+import 'package:luxora_cosmetics_frontend/core/constants/app_constants.dart';
 import 'package:luxora_cosmetics_frontend/core/constants/app_paths.dart';
 import 'package:luxora_cosmetics_frontend/core/enums/widgets.dart';
 import 'package:luxora_cosmetics_frontend/features/presentation/screens/base/widgets/footer/widgets/join_us_grid.dart';
@@ -91,7 +92,7 @@ class _FooterWidgetState extends State<FooterWidget> {
         ),
         _buildSocialButton(
           path: AppPaths.vectors.instagramIcon,
-          socialUrl: 'https://instagram.com',
+          socialUrl: AppConfig.instagramPath,
         ),
         _buildSocialButton(
           path: AppPaths.vectors.twitterIcon,
@@ -159,21 +160,21 @@ class _FooterWidgetState extends State<FooterWidget> {
             items: [
               JoinUsGridItem(
                 imagePath: AppPaths.images.joinUsImage1,
-                instagramUrl: 'https://instagram.com',
+                instagramUrl: AppConfig.instagramPath,
               ),
               JoinUsGridItem(
                 imagePath: AppPaths.images.joinUsImage2,
-                instagramUrl: 'https://instagram.com',
+                instagramUrl: AppConfig.instagramPath,
               ),
               if (isTabletScreen != true)
                 JoinUsGridItem(
                   imagePath: AppPaths.images.joinUsImage3,
-                  instagramUrl: 'https://instagram.com',
+                  instagramUrl: AppConfig.instagramPath,
                 ),
               if (isTabletScreen != true)
                 JoinUsGridItem(
                   imagePath: AppPaths.images.joinUsImage4,
-                  instagramUrl: 'https://instagram.com',
+                  instagramUrl: AppConfig.instagramPath,
                 ),
             ],
           ),
@@ -252,7 +253,7 @@ class _FooterWidgetState extends State<FooterWidget> {
             items: [
               JoinUsGridItem(
                 imagePath: AppPaths.images.joinUsImage1,
-                instagramUrl: 'https://instagram.com',
+                instagramUrl: AppConfig.instagramPath,
               ),
             ],
           ),

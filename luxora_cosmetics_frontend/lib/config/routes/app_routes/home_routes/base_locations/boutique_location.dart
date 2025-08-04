@@ -13,10 +13,11 @@ class BoutiqueLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.boutiqueScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.boutiqueScreen)}',
-          child: const BoutiqueScreen()),
+        key: ValueKey(AppPaths.routes.boutiqueScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.boutiqueScreen)}',
+        child: const BoutiqueScreen(),
+      ),
     ];
     return pages;
   }

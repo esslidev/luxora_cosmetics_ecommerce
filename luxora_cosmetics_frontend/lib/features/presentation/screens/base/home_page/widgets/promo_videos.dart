@@ -28,15 +28,18 @@ class _PromoVideosState extends State<PromoVideos> {
     return Stack(
       alignment: Alignment.center,
       children: [
-        ConstrainedBox(
-          constraints: BoxConstraints(maxWidth: r.size(600)),
-          child: CustomDisplay(
-            assetPath: AppPaths.animatedImages.promoVideosShortVideo,
-            width: double.infinity,
-            onPressed: () {},
+        Align(
+          alignment: Alignment.center,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: r.size(600)),
+            child: CustomDisplay(
+              assetPath: AppPaths.animatedImages.promoVideosShortVideo,
+              width: double.infinity,
+              onPressed: () {},
+            ),
           ),
         ),
-        Align(
+        /*Align(
           alignment: Alignment.center,
           child: IgnorePointer(
             child: CustomDisplay(
@@ -45,7 +48,7 @@ class _PromoVideosState extends State<PromoVideos> {
               height: r.size(40),
             ),
           ),
-        ),
+        ),*/
       ],
     );
   }

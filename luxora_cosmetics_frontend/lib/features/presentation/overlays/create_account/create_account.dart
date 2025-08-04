@@ -771,7 +771,7 @@ class CreateAccountOverlay {
                               Flexible(
                                 child: CustomText(
                                   text:
-                                      "En créant un compte, vous acceptez la Politique de confidentialité et les Conditions générales de vente de $appName.",
+                                      "En créant un compte, vous acceptez la Politique de confidentialité et les Conditions générales de vente de ${AppConfig.appName}.",
                                   fontSize: r.size(9),
                                 ),
                               ),

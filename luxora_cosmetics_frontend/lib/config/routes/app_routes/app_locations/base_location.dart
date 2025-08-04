@@ -28,7 +28,7 @@ class HomeLocation extends BeamLocation {
     final List<BeamPage> pages = [
       const BeamPage(
         key: ValueKey('base'),
-        title: appName,
+        title: AppConfig.appName,
         child: BaseScreen(),
       ),
     ];

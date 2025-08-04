@@ -13,10 +13,11 @@ class BadRoutingLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.badRoutingScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.badRoutingScreen)}',
-          child: const BadRoutingScreen()),
+        key: ValueKey(AppPaths.routes.badRoutingScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.badRoutingScreen)}',
+        child: const BadRoutingScreen(),
+      ),
     ];
     return pages;
   }

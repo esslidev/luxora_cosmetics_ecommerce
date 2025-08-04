@@ -254,7 +254,7 @@ class _ContactScreenState extends State<ContactScreen> {
                       child: _buildContactCard(
                         svgIconPath: AppPaths.vectors.phoneIcon,
                         title: 'Numéro de téléphone',
-                        value: phoneNumber,
+                        value: AppConfig.phoneNumber,
                       ),
                     ),
                     Expanded(
@@ -262,7 +262,7 @@ class _ContactScreenState extends State<ContactScreen> {
                       child: _buildContactCard(
                         svgIconPath: AppPaths.vectors.emailIcon,
                         title: 'Adresse e-mail',
-                        value: addressEmail,
+                        value: AppConfig.addressEmail,
                       ),
                     ),
                   ],
@@ -273,7 +273,7 @@ class _ContactScreenState extends State<ContactScreen> {
           Expanded(
             flex: 2,
             child: GoogleMap(
-              mapUrl: mapLocationUrl,
+              mapUrl: AppConfig.mapLocationUrl,
               width: r.size(240),
               height: r.size(340),
             ),
@@ -303,12 +303,12 @@ class _ContactScreenState extends State<ContactScreen> {
                 _buildContactCard(
                   svgIconPath: AppPaths.vectors.phoneIcon,
                   title: 'Numéro de téléphone',
-                  value: phoneNumber,
+                  value: AppConfig.phoneNumber,
                 ),
                 _buildContactCard(
                   svgIconPath: AppPaths.vectors.emailIcon,
                   title: 'Adresse e-mail',
-                  value: addressEmail,
+                  value: AppConfig.addressEmail,
                 ),
               ],
             ),

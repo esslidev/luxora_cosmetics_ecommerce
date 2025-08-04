@@ -12,7 +12,7 @@ class AppRoutes {
   static final List<BeamLocation> _beamLocations = [
     HomeLocation(),
     BadRoutingLocation(),
-    MaintenanceLocation()
+    MaintenanceLocation(),
   ];
 
   static final appBeamerDelegate = BeamerDelegate(
@@ -21,25 +21,28 @@ class AppRoutes {
     guards: [
       BeamGuard(
         pathPatterns: ['/*'],
-        check: (context, location) => onMaintenance == false,
+        check: (context, location) => AppConfig.onMaintenance == false,
         beamToNamed: (_, __) => AppPaths.routes.maintenanceScreen,
       ),
       BeamGuard(
         pathPatterns: [AppPaths.routes.editProfileScreen],
-        check: (context, location) =>
-            PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
+        check:
+            (context, location) =>
+                PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
         beamToNamed: (_, __) => AppPaths.routes.homePageScreen,
       ),
       BeamGuard(
         pathPatterns: [AppPaths.routes.orderHistoryScreen],
-        check: (context, location) =>
-            PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
+        check:
+            (context, location) =>
+                PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
         beamToNamed: (_, __) => AppPaths.routes.homePageScreen,
       ),
       BeamGuard(
         pathPatterns: [AppPaths.routes.checkoutScreen],
-        check: (context, location) =>
-            PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
+        check:
+            (context, location) =>
+                PrefsUtil.containsKey(PrefsKeys.userAccessToken) == true,
         beamToNamed: (_, __) => AppPaths.routes.homePageScreen,
       ),
     ],

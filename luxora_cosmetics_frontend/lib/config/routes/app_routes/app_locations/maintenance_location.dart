@@ -13,10 +13,11 @@ class MaintenanceLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.maintenanceScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.maintenanceScreen)}',
-          child: const MaintenanceScreen()),
+        key: ValueKey(AppPaths.routes.maintenanceScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.maintenanceScreen)}',
+        child: const MaintenanceScreen(),
+      ),
     ];
     return pages;
   }

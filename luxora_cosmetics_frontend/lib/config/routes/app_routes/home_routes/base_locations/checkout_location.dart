@@ -17,11 +17,13 @@ class CheckoutLocation extends BeamLocation<BeamState> {
     final bool isCart = uri.queryParameters['isCart'] == 'true';
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(
-              '${AppPaths.routes.checkoutScreen}$productIds$isDelivered$isCart'),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.checkoutScreen)}',
-          child: CheckoutScreen()),
+        key: ValueKey(
+          '${AppPaths.routes.checkoutScreen}$productIds$isDelivered$isCart',
+        ),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.checkoutScreen)}',
+        child: CheckoutScreen(),
+      ),
     ];
     return pages;
   }

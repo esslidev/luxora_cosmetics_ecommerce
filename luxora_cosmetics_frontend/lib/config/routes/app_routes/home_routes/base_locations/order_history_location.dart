@@ -13,10 +13,11 @@ class OrderHistoryLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.orderHistoryScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.orderHistoryScreen)}',
-          child: const OrderHistoryScreen()),
+        key: ValueKey(AppPaths.routes.orderHistoryScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.orderHistoryScreen)}',
+        child: const OrderHistoryScreen(),
+      ),
     ];
     return pages;
   }

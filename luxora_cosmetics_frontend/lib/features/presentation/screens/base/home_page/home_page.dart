@@ -108,7 +108,7 @@ class _HomePageScreenState extends State<HomePageScreen> {
                 ),
               ],
             ),
-            BrandsSlider(
+            /* BrandsSlider(
               brandsPaths: [
                 AppPaths.images.calvinKleinBrandImage,
                 AppPaths.images.aloeVeraBrandImage,
@@ -116,7 +116,7 @@ class _HomePageScreenState extends State<HomePageScreen> {
                 AppPaths.images.barioneBrandImage,
                 AppPaths.images.vaoodaBrandImage,
               ],
-            ),
+            ),*/
           ],
         ),
       ],

@@ -13,10 +13,11 @@ class HomePageLocation extends BeamLocation<BeamState> {
   List<BeamPage> buildPages(BuildContext context, BeamState state) {
     final List<BeamPage> pages = [
       BeamPage(
-          key: ValueKey(AppPaths.routes.homePageScreen),
-          title:
-              '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.homePageScreen)}',
-          child: const HomePageScreen()),
+        key: ValueKey(AppPaths.routes.homePageScreen),
+        title:
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.homePageScreen)}',
+        child: const HomePageScreen(),
+      ),
     ];
     return pages;
   }

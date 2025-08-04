@@ -17,7 +17,7 @@ class ProductOverviewLocation extends BeamLocation<BeamState> {
       BeamPage(
         key: ValueKey('${AppPaths.routes.productOverviewScreen}$productId'),
         title:
-            '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.productOverviewScreen)}',
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.productOverviewScreen)}',
         child: ProductOverviewScreen(productId: productId),
       ),
     ];

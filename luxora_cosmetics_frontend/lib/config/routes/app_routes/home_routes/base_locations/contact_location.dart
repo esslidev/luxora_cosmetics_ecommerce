@@ -15,7 +15,7 @@ class ContactLocation extends BeamLocation<BeamState> {
       BeamPage(
         key: ValueKey(AppPaths.routes.contactScreen),
         title:
-            '$appName | ${AppPaths.routes.getRouteName(AppPaths.routes.contactScreen)}',
+            '${AppConfig.appName} | ${AppPaths.routes.getRouteName(AppPaths.routes.contactScreen)}',
         child: const ContactScreen(),
       ),
     ];
